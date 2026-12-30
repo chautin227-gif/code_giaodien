@@ -1,0 +1,253 @@
+<?xml version="1.0" ?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>940</width>
+    <height>660</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Hồ cá thông minh</string>
+  </property>
+  <property name="styleSheet">
+   <string>
+QWidget { background:#ffffff; color:#172b4d; font-family:'Segoe UI'; font-size:14px; }
+QLabel#lblHeader { color:#0b3d91; font-size:17px; font-weight:bold; }
+QLabel#lblLogo, QLabel#lblStudent { color:#0b3d91; font-size:15px; font-weight:bold; }
+QGroupBox { background:#f8fafc; border:1px solid #dbe3ef; border-radius:16px; margin-top:24px; padding-top:8px; font-weight:bold; }
+QGroupBox::title { subcontrol-origin:margin; left:12px; color:#1d4ed8; }
+QGroupBox QWidget { background:transparent; }
+QGroupBox QFrame#card1, QGroupBox QFrame#card2, QGroupBox QFrame#card3, QGroupBox QFrame#card4 { background:#ffffff; border-radius:14px; }
+QPushButton#btnAuto, QPushButton#btnTest { background:#eef2f7; border:2px solid #cbd5e1; border-radius:16px; min-height:30px; font-weight:bold; }
+QPushButton#btnAuto:checked { background:#2563eb; border-color:#1d4ed8; color:white; }
+QGroupBox QPushButton { background:#dbe3ef; border:none; border-radius:16px; min-height:32px; font-weight:bold; }
+QGroupBox QPushButton:hover { background:#c7d2e3; }
+QGroupBox QPushButton:checked { background:#10b981; color:white; }
+QGroupBox QLabel#temp1, QGroupBox QLabel#temp2 { background:#fff1e6; color:#c2410c; border-radius:10px; padding:8px; font-weight:bold; }
+QGroupBox QLabel#hum1, QGroupBox QLabel#hum2 { background:#e7f5ff; color:#1864ab; border-radius:10px; padding:8px; font-weight:bold; }
+</string>
+  </property>
+  <layout class="QVBoxLayout" name="root">
+   <item><layout class="QHBoxLayout" name="header"><item><widget class="QLabel" name="lblLogo"><property name="text"><string>HCMUTE</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="minimumSize"><size><width>190</width><height>82</height></size></property></widget></item><item><widget class="QLabel" name="lblHeader"><property name="text"><string>TRƯỜNG ĐẠI HỌC SƯ PHẠM KỸ THUẬT TP.HCM
+KHOA ĐIỆN - ĐIỆN TỬ
+CƠ SỞ VÀ ỨNG DỤNG IOT
+HỆ THỐNG HỒ CÁ THÔNG MINH</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item><item><widget class="QLabel" name="lblStudent"><property name="text"><string>Châu Thành Tín
+MSSV: 24119205</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="minimumSize"><size><width>190</width><height>80</height></size></property></widget></item></layout></item>
+   <item><layout class="QHBoxLayout" name="autoRow"><item><widget class="QPushButton" name="btnAuto"><property name="text"><string>CHẾ ĐỘ TỰ ĐỘNG: TẮT</string></property><property name="checkable"><bool>true</bool></property></widget></item><item><widget class="QPushButton" name="btnTest"><property name="text"><string>Mô phỏng sự cố</string></property></widget></item></layout></item><item><widget class="QLabel" name="lblAlert"><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item><item>
+    <layout class="QHBoxLayout" name="body">
+     <item>
+      <layout class="QVBoxLayout" name="left">
+       <item>
+        <widget class="QGroupBox" name="room1">
+         <property name="title">
+          <string>CHIẾU SÁNG VÀ LÀM MÁT</string>
+         </property>
+         <layout class="QGridLayout" name="g1">
+          <item row="0" column="0">
+           <widget class="QFrame" name="card1">
+            <layout class="QVBoxLayout" name="v1">
+             <item>
+              <widget class="QLabel" name="bulb1">
+               <property name="text">
+                <string/>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="name1">
+               <property name="text">
+                <string>Đèn</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn1">
+               <property name="text">
+                <string>TẮT</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QFrame" name="card2">
+            <layout class="QVBoxLayout" name="v2">
+             <item>
+              <widget class="QLabel" name="bulb2">
+               <property name="text">
+                <string/>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="name2">
+               <property name="text">
+                <string>Quạt</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn2">
+               <property name="text">
+                <string>TẮT</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="temp1">
+            <property name="text">
+             <string>Nhiệt độ: -- °C</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLabel" name="hum1">
+            <property name="text">
+             <string>Độ ẩm: -- %</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="room2">
+         <property name="title">
+          <string>CHẤT LƯỢNG NƯỚC</string>
+         </property>
+         <layout class="QGridLayout" name="g2">
+          <item row="0" column="0">
+           <widget class="QFrame" name="card3">
+            <layout class="QVBoxLayout" name="v3">
+             <item>
+              <widget class="QLabel" name="bulb3">
+               <property name="text">
+                <string/>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="name3">
+               <property name="text">
+                <string>Máy lạnh</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn3">
+               <property name="text">
+                <string>TẮT</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QFrame" name="card4">
+            <layout class="QVBoxLayout" name="v4">
+             <item>
+              <widget class="QLabel" name="bulb4">
+               <property name="text">
+                <string/>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="name4">
+               <property name="text">
+                <string>Tivi</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn4">
+               <property name="text">
+                <string>TẮT</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="temp2">
+            <property name="text">
+             <string>Nhiệt độ: -- °C</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="chartBox">
+       <property name="title">
+        <string>NHIỆT ĐỘ NƯỚC VÀ ĐỘ PH</string>
+       </property>
+       <layout class="QVBoxLayout" name="chartLayout"/>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
